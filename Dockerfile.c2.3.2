@@ -1,0 +1,16 @@
+FROM composer:2.3.2
+RUN chmod +x /usr/local/bin/install-php-extensions \
+ && install-php-extensions \
+      bcmath \
+      exif \
+      gd \
+      imagick \
+      memcached \
+      mysqli \
+      pcntl \
+      soap \
+      sockets \
+      ssh2 \
+      uuid \
+      xsl \
+ && echo done

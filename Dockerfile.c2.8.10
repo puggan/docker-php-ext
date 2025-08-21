@@ -1,0 +1,17 @@
+FROM composer:2.8.10
+RUN apk add --no-cache linux-headers \
+ && chmod +x /usr/local/bin/install-php-extensions \
+ && install-php-extensions \
+      bcmath \
+      exif \
+      gd \
+      intl \
+      memcached \
+      mysqli \
+      pcntl \
+      soap \
+      sockets \
+      ssh2 \
+      uuid \
+      xsl \
+ && echo done

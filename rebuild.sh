@@ -42,5 +42,7 @@ build_image Dockerfile.c2.6.6
 build_image Dockerfile.c2.8.2 php8.3
 build_image Dockerfile.c2.8.10
 build_image Dockerfile.c2.8.12
-build_image Dockerfile.php8.4-c2.9.5 php8.4
-build_image Dockerfile.c2.9.5 latest php8.5
+build_image Dockerfile.php8.4-c2.9.5
+build_image Dockerfile.c2.9.5
+build_image Dockerfile.php8.4-c2.10.2 php8.4
+build_image Dockerfile.c2.10.2 latest php8.5
